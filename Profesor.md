@@ -1,7 +1,8 @@
+# Perfil de Profesor
+Desde la página principal, en la primera sección, se puede acceder a los perfiles de profesor haciendo click en su nombre. En este perfil encontrará el _Horario_ y diferentes acciones.
+
 # Cargar Coins
 Para dar monedas a algún alumno se debe ir a su propio perfil de profesor y cliquear el botón "Cargar Coins",  y rellenar el formulario: elegir Alumno, cantidad de coins en Carga y un Asunto. Luego _Cargar_
-
-![Cargar Coins Form](https://imgur.com/a/jJ4fn)
 
 # Agregar un Bien (Herramientas y materiales)
 En la página de inicio, tercera sección, a través del símbolo + se puede acceder al formulario para agregar un Bien, para ello solo necesita un nombre y su costo
